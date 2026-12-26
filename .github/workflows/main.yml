@@ -8,6 +8,6 @@ jobs:
    demo:
     runs-on: ubuntu-latest
 
-   steps:
+    steps:
      - name: greeting
-      run: echo "Welcome, Rakesh"
+       run: echo "Welcome, Rakesh"
